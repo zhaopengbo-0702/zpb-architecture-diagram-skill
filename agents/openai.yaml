@@ -1,0 +1,6 @@
+interface:
+  display_name: "ZPB 科研模型架构图"
+  short_description: "按作图人真实需求动态构图（严禁死套模板）：LaTeX 矢量公式全转曲、全横向零竖排、画布四边严格对称、600 DPI PDF/PNG 与 Draw.io 同步导出"
+  default_prompt: "请使用 $zpb-architecture-diagram-skill，首先严格对齐下面模型的真实结构、阶段数与我的自定义风格/配色要求（严禁死套固定模板），并自动应用原生 LaTeX 全矢量公式、Times New Roman、全横向零竖排与画布四边严格对称规范绘制架构图。"
+policy:
+  allow_implicit_invocation: true
